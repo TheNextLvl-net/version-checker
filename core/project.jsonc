@@ -1,0 +1,18 @@
+{
+  "$schema": "https://github.com/java-package-manager/jpm/releases/latest/download/project.schema.json",
+  "name": "core",
+  "dev": {
+    "com.google.code.gson:gson": {
+      "version": "^2.15.0",
+      "api": true
+    },
+    "org.jetbrains:annotations": {
+      "version": "^26.1.0",
+      "api": true
+    },
+    "org.jspecify:jspecify": {
+      "version": "^1.0.1",
+      "api": true
+    }
+  }
+}

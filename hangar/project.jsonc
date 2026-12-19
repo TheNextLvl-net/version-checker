@@ -1,0 +1,10 @@
+{
+  "$schema": "https://github.com/java-package-manager/jpm/releases/latest/download/project.schema.json",
+  "name": "hangar",
+  "runtime": {
+    "workspace:core": "*"
+  },
+  "test": {
+    "com.google.code.gson:gson": "^2.15.0"
+  }
+}
