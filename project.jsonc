@@ -3,7 +3,6 @@
   "group": "net.thenextlvl.version-checker",
   "name": "version-checker",
   "license": "GPL-3.0-or-later",
-  "version": "1.0.1",
   "java": 25,
   "target": 21,
   "workspace": [
