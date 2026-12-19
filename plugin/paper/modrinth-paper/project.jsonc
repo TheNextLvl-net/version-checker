@@ -1,7 +1,7 @@
 {
   "$schema": "https://github.com/java-package-manager/jpm/releases/latest/download/project.schema.json",
   "name": "modrinth-paper",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "runtime": {
     "workspace:modrinth": "*",
     "workspace:paper": "*"
